@@ -1,18 +1,28 @@
-    # THE MATH
-    #### Video Demo:  <URL HERE>
-    #### Description: This is about a math game where you can test you math strength in 30 seconds and if you are a high scorer then a cow will congrats you and show the new high score and also show the wrong answers and if you are not able to make a high score then it will show normally Score with wrong answers. 
+# THE MATH
+
+## Video Demo
+
+<URL HERE>
+
+## Description
+
+THE MATH is a 30-second math game that tests your calculation skills. During the game, you answer as many math problems as you can and earn points for each correct answer. At the end, the game displays your score and any incorrect answers.
+
+If you set a new high score, the game congratulates you and shows a cow. If you do not set a high score, the game simply displays your score and incorrect answers.
 
 ### Installation
 
 To play the math game on your computer, follow these steps:
 
-1. Clone the repository:
+1. Clone only the `final_project` directory:
    ```bash
-   git clone https://github.com/azizulhakim0794/cs50p.git
+   git clone --filter=blob:none --sparse https://github.com/azizulhakim0794/cs50p.git
+   cd cs50p
+   git sparse-checkout set final_project
    ```
 2. Navigate to the project directory:
    ```bash
-   cd cs50p/final_project
+   cd final_project
    ```
 3. Install the dependencies:
    ```bash
