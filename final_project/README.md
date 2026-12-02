@@ -1,8 +1,7 @@
 # THE MATH
 
-## Video Demo
+### Video Demo <URL https://youtu.be/X4P0KWhNh2g>
 
-<URL HERE>
 
 ## Description
 
