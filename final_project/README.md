@@ -1,6 +1,6 @@
 # THE MATH
 
-### Video Demo <URL https://youtu.be/X4P0KWhNh2g>
+### Video Demo <URL https://youtu.be>
 
 
 ## Description
